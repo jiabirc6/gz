@@ -15,7 +15,6 @@ IP-CIDR,103.115.43.2/32,no-resolve
 # 国外DNS
 DOMAIN-SUFFIX,shlii.io
 DOMAIN-SUFFIX,emby.fastcdn.dpdns.org
-DOMAIN-SUFFIX,kkp.zhezhi.art
 DOMAIN-SUFFIX,emby.sadchicktv.com
 DOMAIN-SUFFIX,emby.nas.edu.kg
 DOMAIN-SUFFIX,emos.best
