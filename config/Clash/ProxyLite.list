@@ -1,4 +1,4 @@
-# 代理补充列表
+# 代理补充列表（已移除与 emby.list 重复的域名）
 
 # 域名后缀匹配
 DOMAIN-SUFFIX,qichiyu.com
@@ -14,17 +14,6 @@ IP-CIDR,103.115.43.2/32,no-resolve
 
 # 国外DNS
 DOMAIN-SUFFIX,shlii.io
-DOMAIN-SUFFIX,emby.fastcdn.dpdns.org
-DOMAIN-SUFFIX,emby.sadchicktv.com
-DOMAIN-SUFFIX,emby.nas.edu.kg
-DOMAIN-SUFFIX,emos.best
-DOMAIN-SUFFIX,m.mobaiemby.site
-DOMAIN-SUFFIX,emby.younoyes.com
-DOMAIN-SUFFIX,yp.lyezi.cc
-DOMAIN-SUFFIX,emby.heisi.org
-DOMAIN-SUFFIX,lite.cn2gias.uk
-DOMAIN-SUFFIX,embymv.link
-DOMAIN-SUFFIX,link00.okemby.org
 DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
 DOMAIN-SUFFIX,dot.sb
@@ -45,6 +34,6 @@ IP-CIDR,208.67.220.220/32,no-resolve
 # 机场
 DOMAIN-SUFFIX,xueshan.shop
 DOMAIN-SUFFIX,xueshan.us
-DOMAIN-SUFFIX,良心云.com
-DOMAIN-SUFFIX,三毛机场.com
+DOMAIN-SUFFIX,xn--9kqz23b19z.com
+DOMAIN-SUFFIX,xn--ehqx7tcnnope.com
 DOMAIN-SUFFIX,sntp.uk

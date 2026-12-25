@@ -1,8 +1,8 @@
-# 内容：OpenAi Bard anthropic
+# 内容：OpenAI / Anthropic / Gemini / 常用海外 AI 服务（不含 muse.ai，muse.ai 走 Meta）
 # 域名关键字匹配
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,Claude
+DOMAIN-KEYWORD,claude
 # 域名后缀匹配
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,chatgpt.com
@@ -24,3 +24,9 @@ DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,b.ai
+DOMAIN-SUFFIX,hark.com
+DOMAIN-SUFFIX,businessaicode.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,api.antigravity.google
